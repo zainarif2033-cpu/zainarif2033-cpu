@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Muhammad Zain</h1>
 <h3 align="center">Data Analyst | Power BI, SQL, Excel & Google Sheets Specialist</h3>
 
-<img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
+<img align="right" alt="Coding Animation" width="400" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
 
 
 <p align="center">
@@ -17,16 +17,11 @@
 ---
 
 ### 👨‍💻 About Me
-
-<img align="right" alt="Coding Animation" width="400" src="https://cdn.dribbble.com/userupload/21955253/file/original-cbc2133f09318197a07643d9033a3f16.gif" />
-
 - 🔭 **Currently working on:** Interactive Power BI Dashboards, SQL Data Modeling & Predictive Churn Analytics
 - 📊 **Core Focus:** Turning raw datasets (500,000+ rows) into clean, actionable business insights
 - 💬 **Ask me about:** Power BI, DAX, Power Query, MySQL, Microsoft Excel & Google Sheets
 - 📫 **Reach me at:** **zainarif2033@gmail.com**
 - ⚡ **Fun fact:** I love turning messy spreadsheets into clean one-page dashboards (and keeping things light with good humor 😊)
-
-<br clear="right"/>
 
 ---
 
