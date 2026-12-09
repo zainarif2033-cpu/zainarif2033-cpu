@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Muhammad Zain</h1>
-<h3 align="center">Data Analyst | Power BI, SQL, Excel & Google Sheets Specialist</h3>
+<h3 align="center">Data Analyst | Excel,Google Sheets,Power BI & SQL Specialist</h3>
 
 <img align="right" alt="Coding Animation" width="400" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
 
