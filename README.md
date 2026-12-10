@@ -21,7 +21,7 @@
 - 📊 **Core Focus:** Turning raw datasets (500,000+ rows) into clean, actionable business insights
 - 💬 **Ask me about:** Power BI, DAX, Power Query, MySQL, Microsoft Excel & Google Sheets
 - 📫 **Reach me at:** **zainarif2033@gmail.com**
-- ⚡ **Fun fact:** I am so funny😊
+- ⚡ **Fun fact:** I am funny😊
 
 <br clear="right"/>
 
