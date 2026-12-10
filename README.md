@@ -1,10 +1,8 @@
 <h1 align="center">Hi 👋, I'm Muhammad Zain</h1>
-<h3 align="center">Data Analyst | Excel Google Sheets Power BI & SQL Specialist</h3>
-
-<img align="right" alt="Coding Animation" width="400" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
-
+<h3 align="center">Data Analyst | Excel, Google Sheets, Power BI & SQL Specialist</h3>
 
 <p align="center">
+  <img src="https://komarev.com/ghpvc/?username=zainarif2033-cpu&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="zainarif2033-cpu" />
   <a href="https://linkedin.com/in/zain-analyst" target="blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -16,11 +14,16 @@
 ---
 
 ### 👨‍💻 About Me
+
+<img align="right" alt="Coding Animation" width="400" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif" />
+
 - 🔭 **Currently working on:** Interactive Power BI Dashboards, SQL Data Modeling & Predictive Churn Analytics
 - 📊 **Core Focus:** Turning raw datasets (500,000+ rows) into clean, actionable business insights
 - 💬 **Ask me about:** Power BI, DAX, Power Query, MySQL, Microsoft Excel & Google Sheets
 - 📫 **Reach me at:** **zainarif2033@gmail.com**
-- ⚡ **Fun fact:** I love turning messy spreadsheets into clean one-page dashboards (and keeping things light with good humor 😊)
+- ⚡ **Fun fact:** I am so funny😊
+
+<br clear="right"/>
 
 ---
 
